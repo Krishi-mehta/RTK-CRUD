@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Edu+AU+VIC+WA+NT+Hand&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Madimi+One&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-theme="light">
+    <div class="container">
+      <div class="navbar">
+        <h1 class="logo">&lt;SS /&gt;</h1>
+        <div class="hamburger" onclick="toggleSidebar()">&#9776;</div>
+
+        <div class="nav-items">
+          <ul class="nav-links">
+            <li><a href="#about"> About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button class="nav-icon" id="themeToggle">
+            <i class="fas fa-sun" style="font-size: 24px; color: black"></i>
+          </button>
+          <button class="cv-button">
+            <a href="./krishi_resume.pdf" download="">Download CV</a>
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+          <h2>&lt;SS/&gt;</h2>
+          <span class="close-btn" onclick="toggleSidebar()">&times;</span>
+        </div>
+
+        <div class="sidebar-links">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+          <div class="theme-toggle" id="themeToggleSidebar">
+            <span>Switch Theme</span>
+            <button id="themeToggle"
+              ><i class="fas fa-sun" style="font-size: 24px; color: black" ></i
+            ></button>
+          </div>
+          <button class="download-btn">Download CV</button>
+        </div>
+      </div>
+
+      <div class="intro">
+        <div class="text-pic">
+          <div class="intro-text">
+            <h1 class="greeting">Hi, I’m Sagar 👋</h1>
+            <p class="objective">
+              I'm a full stack developer (React.js & Node.js) with a focus on
+              creating (and occasionally designing) exceptional digital
+              experiences that are fast, accessible, visually appealing, and
+              responsive. Even though I have been creating web applications for
+              over 7 years, I still love it as if it was something new.
+            </p>
+            <p class="location">
+              <i class="fa-solid fa-location-dot"
+                ><span class="location-span">Ahmedabad, India</span></i
+              >
+            </p>
+            <div class="dot-text">
+              <p class="dot"></p>
+              <span class="span-p">Available for new projects</span>
+            </div>
+            <p class="intro-icons">
+              <i class="fa-brands fa-github"></i
+              ><i class="fa-brands fa-twitter"></i
+              ><i class="fa-brands fa-figma"></i>
+            </p>
+          </div>
+          <div class="profile-picture">
+            <img class="profile" src="images/profile-picture.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="about-me-container">
+        <div class="about-me">
+          <button class="aboutme-button">About me</button>
+          <div class="about-pic-text">
+            <div class="pic-div">
+              <div class="profile-picture2">
+                <img src="images/pic-fullpose.jpg" alt="" class="aboutme-img" />
+              </div>
+            </div>
+            <div class="aboutme-text">
+              <h2 class="aboutme-heading">
+                Curious about me? Here you have it:
+              </h2>
+              <ul class="aboutme-description">
+                <p>
+                  I'm a passionate, self-proclaimed designer who specializes in
+                  full stack development (React.js & Node.js). I am very
+                  enthusiastic about bringing the technical and visual aspects
+                  of digital products to life. User experience, pixel perfect
+                  design, and writing clear, readable, highly performant code
+                  matters to me.
+                </p>
+                <p>
+                  I began my journey as a web developer in 2015, and since then,
+                  I've continued to grow and evolve as a developer, taking on
+                  new challenges and learning the latest technologies along the
+                  way. Now, in my early thirties, 7 years after starting my web
+                  development journey, I'm building cutting-edge web
+                  applications using modern technologies such as Next.js,
+                  TypeScript, Nestjs, Tailwindcss, Supabase and much more.
+                </p>
+                <p>
+                  I am very much a progressive thinker and enjoy working on
+                  products end to end, from ideation all the way to development.
+                </p>
+                <p>
+                  When I'm not in full-on developer mode, you can find me
+                  hovering around on twitter or on indie hacker, witnessing the
+                  journey of early startups or enjoying some free time. You can
+                  follow me on Twitter where I share tech-related bites and
+                  build in public, or you can follow me on GitHub.
+                </p>
+                Finally, some quick bits about me.
+                <ul class="about-me-links">
+                  <li>B.E. in Computer Engineering</li>
+                  <li>Avid learner</li>
+                  <li>Full time freelancer</li>
+                  <li>Aspiring indie hacker</li>
+                </ul>
+                <p>
+                  One last thing, I'm available for freelance work, so feel free
+                  to reach out and say hello! I promise I don't bite 😉
+                </p>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-container">
+        <div class="skill-heading">
+          <button class="skill">Skill</button>
+          <p class="skill-description">
+            The skills, tools and technologies I am really good at:
+          </p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-img">
+            <img src="images/Desktop/icon-javscript.svg" alt="" />
+            <p class="skill-title">Javascript</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-typescript.svg" alt="" />
+            <p class="skill-title">Typescript</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-react.svg" alt="" />
+            <p class="skill-title">React</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-nextjs.svg" alt="" />
+            <p class="skill-title">Next.js</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-nodejs.svg" alt="" />
+            <p class="skill-title">Node.js</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-express.svg" alt="" />
+            <p class="skill-title">Express.js</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-nest.svg" alt="" />
+            <p class="skill-title">Nest.js</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-socket.svg" alt="" />
+            <p class="skill-title">Socket.io</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-postgresql.svg" alt="" />
+            <p class="skill-title">PostgreSQL</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-mongodb.svg" alt="" />
+            <p class="skill-title">MongoDB</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-sass.svg" alt="" />
+            <p class="skill-title">Sass/Scss</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-tailwindcss.svg" alt="" />
+            <p class="skill-title">Tailwindcss</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-figma.svg" alt="" />
+            <p class="skill-title">Figma</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-cypress.svg" alt="" />
+            <p class="skill-title">Cypress</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-storybook.svg" alt="" />
+            <p class="skill-title">Storybook</p>
+          </div>
+          <div class="skill-img">
+            <img src="images/Desktop/icon-git.svg" alt="" />
+            <p class="skill-title">Git</p>
+          </div>
+        </div>
+      </div>
+      <div class="experience">
+        <div class="ex-heading">
+          <button class="ex-button">Experience</button>
+          <p class="ex-description">
+            Here is a quick summary of my most recent experiences:
+          </p>
+        </div>
+        <div class="cards">
+          <div class="card-1">
+            <div class="card-data">
+              <p class="work">Upwork</p>
+              <div class="ex-text">
+                <h3 class="position-heading">Sr. Frontend Developer</h3>
+                <ul class="position">
+                  <li>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </li>
+                  <li>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </li>
+                  <li>, adipisicing elit.</li>
+                  <li>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </li>
+                </ul>
+              </div>
+
+              <p class="year">Nov 2021 - Present</p>
+            </div>
+          </div>
+          <div class="card-1">
+            <div class="card-data">
+              <p class="work">Upwork</p>
+              <div class="ex-text">
+                <h3 class="position-heading">Sr. Frontend Developer</h3>
+                <ul class="position">
+                  <li>Lorem ipsum dolor sit amet, consectetur elit.</li>
+                  <li>Lorem ipsum dolor sit amet elit. Architecto sit</li>
+                  <li>Lorem ipsum dolor sit amet elit.</li>
+                  <li>Lorem ipsum dolor sit amet minus Architecto sit.</li>
+                </ul>
+              </div>
+              <p class="year">Nov 2021 - Present</p>
+            </div>
+          </div>
+          <div class="card-1">
+            <div class="card-data">
+              <p class="work">Upwork</p>
+              <div class="ex-text">
+                <h3 class="position-heading">Sr. Frontend Developer</h3>
+                <ul class="position">
+                  <li>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </li>
+                  <li>Lorem ipsum dolor sit elit. Architecto sit</li>
+                  <li>Lorem ipsum amet consectetur, adipisicing elit.</li>
+                  <li>Lorem ipsum dolor sit amet consectetur adipisicing.</li>
+                </ul>
+              </div>
+              <p class="year">Nov 2021 - Present</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="work-container">
+        <div class="ex-heading">
+          <button class="ex-button">Work</button>
+          <p class="ex-description">
+            Some of the noteworthy projects I have built:
+          </p>
+        </div>
+        <div class="details-1">
+          <div class="fiskil-div">
+            <img src="images/fiskil.png" alt="" class="fiskil-img" />
+          </div>
+
+          <div class="fiskil-text">
+            <div class="fiskil-info">
+              <h4 class="fiskil-heading">Fiskil</h4>
+              <p class="fiskil-detail">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Maecenas nec urna ac tellus volutpat viverra. Vestibulum ante
+                ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+                curae.
+              </p>
+              <div class="fiskil-buttons">
+                <button class="react" style="width: 79px">React</button>
+                <button class="react" style="width: 87px">Next.js</button>
+                <button class="react" style="width: 112px">Typescript</button>
+                <button class="react" style="width: 87px">Nest.js</button>
+                <button class="react" style="width: 120px">PostgreSQL</button>
+                <button class="react" style="width: 119px">Tailwindcss</button>
+                <button class="react" style="width: 81px">Figma</button>
+                <button class="react" style="width: 96px">Cypress</button>
+                <button class="react" style="width: 110px">Storybook</button>
+                <button class="react" style="width: 60px">Git</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="details-1" id="details2">
+          <div class="fiskil-text">
+            <div class="fiskil-info">
+              <h4 class="fiskil-heading">Fiskil</h4>
+              <p class="fiskil-detail">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Maecenas nec urna ac tellus volutpat viverra. Vestibulum ante
+                ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+                curae.
+              </p>
+              <div class="fiskil-buttons">
+                <button class="react" style="width: 79px">React</button>
+                <button class="react" style="width: 87px">Next.js</button>
+                <button class="react" style="width: 112px">Typescript</button>
+                <button class="react" style="width: 87px">Nest.js</button>
+                <button class="react" style="width: 120px">PostgreSQL</button>
+                <button class="react" style="width: 119px">Tailwindcss</button>
+                <button class="react" style="width: 81px">Figma</button>
+                <button class="react" style="width: 96px">Cypress</button>
+                <button class="react" style="width: 110px">Storybook</button>
+                <button class="react" style="width: 60px">Git</button>
+              </div>
+            </div>
+          </div>
+          <div class="fiskil-div">
+            <img src="images/fiskil.png" alt="" class="fiskil-img" />
+          </div>
+        </div>
+        <div class="details-1">
+          <div class="fiskil-div">
+            <img src="images/fiskil.png" alt="" class="fiskil-img" />
+          </div>
+
+          <div class="fiskil-text">
+            <div class="fiskil-info">
+              <h4 class="fiskil-heading">Fiskil</h4>
+              <p class="fiskil-detail">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Maecenas nec urna ac tellus volutpat viverra. Vestibulum ante
+                ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+                curae.
+              </p>
+              <div class="fiskil-buttons">
+                <button class="react" style="width: 79px">React</button>
+                <button class="react" style="width: 87px">Next.js</button>
+                <button class="react" style="width: 112px">Typescript</button>
+                <button class="react" style="width: 87px">Nest.js</button>
+                <button class="react" style="width: 120px">PostgreSQL</button>
+                <button class="react" style="width: 119px">Tailwindcss</button>
+                <button class="react" style="width: 81px">Figma</button>
+                <button class="react" style="width: 96px">Cypress</button>
+                <button class="react" style="width: 110px">Storybook</button>
+                <button class="react" style="width: 60px">Git</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials">
+        <div class="testimonials-heading">
+          <button class="testimonials-button">Testimonials</button>
+          <p class="ex-description">Nice things people have said about me:</p>
+        </div>
+        <div class="testimonials-cards">
+          <div class="test-card1">
+            <img src="images/Desktop/icon-avatar.png" alt="" class="test-img" />
+            <p class="test-details">
+              “Job well done! I am really impressed. He is very very good at
+              what he does:) I would recommend Sagar and will rehire in the
+              future for Frontend development.”
+            </p>
+            <h4 class="test-name">John Doe</h4>
+            <p class="founder">Founder - xyz.com</p>
+          </div>
+          <div class="test-card1">
+            <img src="images/Desktop/icon-avatar.png" alt="" class="test-img" />
+            <p class="test-details">
+              “Job well done! I am really impressed. He is very very good at
+              what he does:) I would recommend Sagar and will rehire in the
+              future for Frontend development.”
+            </p>
+            <h4 class="test-name">John Doe</h4>
+            <p class="founder">Founder - xyz.com</p>
+          </div>
+          <div class="test-card1">
+            <img src="images/Desktop/icon-avatar.png" alt="" class="test-img" />
+            <p class="test-details">
+              “Job well done! I am really impressed. He is very very good at
+              what he does:) I would recommend Sagar and will rehire in the
+              future for Frontend development.”
+            </p>
+            <h4 class="test-name">John Doe</h4>
+            <p class="founder">Founder - xyz.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-details">
+        <div class="contact-heading">
+          <button class="contact-button">Get in touch</button>
+          <p class="contact-description">
+            What’s next? Feel free to reach out to me if you're looking for a
+            developer, have a query, or simply want to connect.
+          </p>
+          <h1 class="mail">
+            <i class="fa-solid fa-envelope"></i>reachsagarshah@gmail.com<i
+              class="fa-solid fa-copy"
+            ></i>
+          </h1>
+          <h1 class="no">
+            <i class="fa-solid fa-phone"></i>+91 8980500565<i
+              class="fa-solid fa-copy"
+            ></i>
+          </h1>
+          <p class="connect">You may also find me on these platforms!</p>
+          <p class="connect-icons">
+            <i class="fa-brands fa-github"></i
+            ><i class="fa-brands fa-twitter"></i
+            ><i class="fa-brands fa-figma"></i>
+          </p>
+        </div>
+      </div>
+      <div class="footer">
+        <p class="footer-p">
+          <i class="fa-solid fa-copyright"></i>2023 | Designed and coded with
+          ❤️️ by Sagar Shah
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function toggleSidebar() {
+        const sidebar = document.getElementById("mobileSidebar");
+        sidebar.classList.toggle("open");
+      }
+      const themeToggle = document.getElementById("themeToggle");
+      const body = document.body;
+
+      themeToggle.addEventListener("click", () => {
+        const isLight = body.getAttribute("data-theme") === "light";
+        body.setAttribute("data-theme", isLight ? "dark" : "light");
+      });
+    </script>
+  </body>
+</html>

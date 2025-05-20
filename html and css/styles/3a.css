@@ -1,0 +1,57 @@
+.heading-title {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.para {
+  margin-top: 0;
+  text-align: center;
+  font-size: 30px;
+}
+.para-span {
+  text-decoration: underline;
+}
+.img-simple {
+  /* object-position: center;*/
+  /* object-fit: contain;  */
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.input-one {
+  padding: 10px 5px;
+  border-radius: 5px;
+  font-size: 15px;
+  border: 1px solid grey;
+}
+.input-two {
+  margin-top: 5px;
+  width: 300px;
+  padding: 10px 10px;
+  border-radius: 30px;
+  border: none;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+.twitter-img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+.p-twitter{
+    border: none;
+    margin-left: 8px;
+    font-size: 18px;
+    vertical-align: middle;
+}
+.button-twitter{
+    background-color: rgb(157, 157, 196);
+    vertical-align: middle;
+    padding: 10px 5px;
+    border-radius: 20px;
+    width: 70px;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+}
